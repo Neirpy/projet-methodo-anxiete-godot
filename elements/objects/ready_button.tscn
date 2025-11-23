@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://d2xpl5wbb2ufb"]
+
+[ext_resource type="PackedScene" uid="uid://coedc6s3h5t8v" path="res://assets/base_objects/interactive_button.tscn" id="1_dsl3a"]
+
+[node name="ReadyButton" instance=ExtResource("1_dsl3a")]

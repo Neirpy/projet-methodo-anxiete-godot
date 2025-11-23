@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://nxnjvhrqux4n"
+path="res://.godot/imported/bébé-frappé.mp3-74c53e115b880e7cece3ef31587269aa.mp3str"
+
+[deps]
+
+source_file="res://elements/sounds/Sons négatifs/bébé-frappé.mp3"
+dest_files=["res://.godot/imported/bébé-frappé.mp3-74c53e115b880e7cece3ef31587269aa.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

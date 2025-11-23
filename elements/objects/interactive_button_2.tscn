@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://c4l2p7nvcb6gs"]
+
+[ext_resource type="PackedScene" uid="uid://coedc6s3h5t8v" path="res://assets/base_objects/interactive_button.tscn" id="1_rh78i"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rh78i"]
+cull_mode = 2
+albedo_color = Color(0.6627451, 0.6627451, 0.6627451, 1)
+
+[node name="InteractiveButton2" instance=ExtResource("1_rh78i")]
+
+[node name="Button" parent="." index="0"]
+surface_material_override/0 = SubResource("StandardMaterial3D_rh78i")

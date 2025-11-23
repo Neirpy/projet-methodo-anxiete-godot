@@ -1,0 +1,238 @@
+[gd_scene load_steps=29 format=4 uid="uid://bmrj2g7gxds0l"]
+
+[ext_resource type="PackedScene" uid="uid://clc5dre31iskm" path="res://addons/godot-xr-tools/xr/start_xr.tscn" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://bni0p2hou6sjl" path="res://main.gd" id="1_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://dt0p66bgrq3qg" path="res://assets/player/character_xr.tscn" id="3_kek77"]
+[ext_resource type="PackedScene" uid="uid://bq3tsmludp6q5" path="res://elements/room/salle_neutre.glb" id="4_7mycd"]
+[ext_resource type="Script" uid="uid://cvw3pmw7brwf3" path="res://script_objects.gd" id="4_yaehf"]
+[ext_resource type="PackedScene" uid="uid://c4l2p7nvcb6gs" path="res://elements/objects/interactive_button_2.tscn" id="5_5vw27"]
+[ext_resource type="PackedScene" uid="uid://d2xpl5wbb2ufb" path="res://elements/objects/ready_button.tscn" id="5_074og"]
+[ext_resource type="PackedScene" uid="uid://cm7xc7fsbnc2t" path="res://elements/room/salle_negative.glb" id="5_lquwl"]
+[ext_resource type="PackedScene" uid="uid://ctiamjfy8muw3" path="res://elements/objects/interactive_button_1.tscn" id="6_7mycd"]
+[ext_resource type="PackedScene" uid="uid://bmr3u0jjwaho6" path="res://elements/objects/interactive_button_3.tscn" id="6_kek77"]
+[ext_resource type="PackedScene" uid="uid://cas7xctqyqx78" path="res://elements/objects/interactive_button_4.tscn" id="7_4c57u"]
+[ext_resource type="PackedScene" uid="uid://3wypy3ukf173" path="res://elements/objects/interactive_button_5.tscn" id="8_efxa6"]
+[ext_resource type="PackedScene" uid="uid://cbtyh1k67r3y8" path="res://elements/objects/interactive_button_6.tscn" id="9_efxa6"]
+[ext_resource type="PackedScene" uid="uid://wn0gdc1idh1c" path="res://elements/objects/interactive_button_7.tscn" id="10_dg77c"]
+[ext_resource type="PackedScene" uid="uid://bhugfexquc527" path="res://elements/objects/interactive_button_8.tscn" id="11_ycdy4"]
+[ext_resource type="PackedScene" uid="uid://dtiyi17gun17i" path="res://elements/objects/interactive_button_9.tscn" id="12_w48qg"]
+[ext_resource type="Texture2D" uid="uid://cect1r0kqddfb" path="res://elements/room/salle_negative_Table_ALB.png" id="15_vivmo"]
+[ext_resource type="Texture2D" uid="uid://b3aeoktrrets" path="res://elements/room/salle_neutre_wood_table_worn_diff_1k.jpg" id="16_2cqfq"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_1bvp3"]
+
+[sub_resource type="Sky" id="Sky_lquwl"]
+sky_material = SubResource("ProceduralSkyMaterial_1bvp3")
+
+[sub_resource type="Environment" id="Environment_7mycd"]
+background_mode = 2
+background_color = Color(0, 0, 0, 0)
+sky = SubResource("Sky_lquwl")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h2yge"]
+size = Vector3(16.496155, 0.4942627, 12.63916)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_keood"]
+resource_name = "Table.001"
+cull_mode = 2
+albedo_texture = ExtResource("15_vivmo")
+roughness = 0.5
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_6w7n2"]
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"format": 34896613377,
+"index_count": 252,
+"index_data": PackedByteArray("AAABAAIAAQAIAAIAAAACAAgAAAAHAAEAAQAHAAkAAAAJAAcAAQAJABAAAAAIAA4AGgABABAAGgAQAAkAAQAbAAgAGgAbAAEADwAOAAgADwAAAA4ADwAIABwACAAbABwAHQAPABwAHQAcABsAHgAPAB0AHgAdABsADwAfAAAAAAAfAAkAGAAPAB4ACQAfACAAGgAJACAAEQAgAB8AEQAaACAAIQAaABEAIQARAB8AGAAeAAUABQAeACIAHgAbACIABQAiAAMAGwADACIAGAAFAAMAGwAaAAoAEgAaACEACgAaABIAGwAjAAMAGwAKACMAGAADABkAAwAjABkAJAAYABkAJAAZACMAFwAYACQAFwAkACMACwAYABcACwAPABgAFwAjABYAJQAXABYACwAXACUAIwAmABYAJQAWACYACwAlACYAIwAKACYAHwAPAAsAJgAKAAwACwAmAAwADAANAAsADAAKAA0AJwALAA0ACgAnAA0AHwALACgAKAALACcACgApACcAKQAUACcAKAAnABQACgAVACkAKQAVABQAFQAoABQACgASABUAFQAqACgAFQASACoAKgATACgAKgASABMABgAoABMAEgAGABMAHwAoAAYAEgAEAAYAHwAGACsABAArAAYAIQAfACsAEgAhAAQABAAhACsA"),
+"lods": [0.02337523, PackedByteArray("AAABAAIAAAACAAgAAQAIAAIAAAAIAA4ADwAOAAgADwAAAA4AAQADAAgADwAIAAMAAAAHAAEAAQAHAAkAAAAJAAcAAQAJABAAEAADAAEAAAAGAAkADwAGAAAAEQAQAAkAEQAJAAYABAARAAYAEgARAAQAEgAQABEAEgAEAAYAAwAQAAoACgAQABIAEgAGABMABgAUABMAEgATABQAFQASABQACgASABUABgALABQABgAPAAsAFQAUAA0ACgAVAA0AFAALAA0ADAAKAA0ADAANAAsAFgAKAAwAAwAKABYACwAXAAwAFwAWAAwACwAYABcAFwAYABYACwAPABgAAwAWABkAGAAZABYAGAADABkAGAAFAAMABQAPAAMAGAAPAAUA"), 0.81286746, PackedByteArray("AAABAAIAAQAIAAIAAAACAAgAAQADAAgAAAAHAAEAAQAHAAkAAAAJAAcAAQAJAAQABAADAAEAAAAGAAkABAAJAAYAAAAIAAUABQAIAAMABQAGAAAAAwAEAAoACgAEAAYACwAFAAMABgAFAAsAAwAKAAwACwADAAwACgAGAA0ABgALAA0ADAAKAA0ADAANAAsA"), 1.2005922, PackedByteArray("AAABAAIAAQADAAIAAAACAAMABAADAAEABQAAAAMAAwAEAAYAAwAGAAUAAQAGAAQABQAGAAAAAQAHAAYAAAAGAAcAAAAHAAEA")],
+"name": "Table.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 44,
+"vertex_data": PackedByteArray("AAAAAAAAAAD//wAA//8AAP//AAAAAAAA//+49hMGAAD//7j26/kAAAAAuPYTBgAAAAC49uv5AAAAAAAA//8AAP//COYAAAAAAAAI5v//AAD/////COYAAAAA///2GQAA//////YZAAAAAP//COYAAAAACOYAAAAAAACK6mQAAAD//wjm//8AAP//6e5u/gAA///r+bj2AAAAAOv5uPYAAAAAbv7p7gAA//9u/unuAAD//27+FREAAAAAbv4VEQAAAADr+UYJAAD//+v5RgkAAP//iuqa/wAA///p7pABAAD//4rqZAAAAAAA6e6QAQAAAAAD83oDAAAAAOnubv4AAAAAiuqa/wAA//8D84T8AAD//wPzegMAAP//hPz7DAAAAACE/PsMAAAAAJr/dBUAAP//mv90FQAAAACa/4rqAAAAAIT8A/MAAP//mv+K6gAA//+E/APzAAAAAAPzhPwAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_p8fw2"]
+resource_name = "salle_negative_Cube"
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"attribute_data": PackedByteArray("tJokAErVujpK1SQAtJq6OrSaLxi0mqZQStUvGErVplBK1aZQtJovGErVLxi0mqZQStWmUBicLxi0mqZQ5tMvGErViAG0mlY5tJqIAUrVVjm0mqZQ5tMvGErVplAYnC8YtJoVBkrVFQa0msk0StXJNErVARy0mgEctJoBHFjPEBaloBAWStUBHKWgEBZYzxAWtJoNBErVDQS0mkMCStXRNkrVQwK0mtE2StWaOLSamji0mvkatJoBHErV+RlK1QEcMtX5GkrVARydnmwW05x0FyrTdBdh0WwWtJoBHGHRbBYq03QX05x0F52ebBYQm/kZStUNBbSaDQW0mg0FStUNBErVDQW0mg0EStUdA7SaHQO0mh0DStVDAkrVHQO0mkMCStUJGbSaCRm0mgkZStX5GUrVCRm0mvkZtJr5GUrV+RpK1fkZtJr5GkrVARxK1fkatJoBHLSa0TVK1dE1StXRNbSa0Ta0mtE1StXRNrSawTdK1cE3StXBN7Samji0msE3StWaOLSaCRlK1QkZStUJGbSa+Rm0mgkZStX5GbSa+Rq0mvkZStX5GkrV+Rq0mgEctJr5GkrVARwQm/kZy5r5GoCbCRl+1AkZ7tT5Ga2d3BadnycWUdLcFmHQJxZK1RUGtJrJNLSaFQZK1ck07tT5GTLV+RrLmvkaftQJGYCbCRlR0twWYdAnFq2d3BadnycW"),
+"format": 34896613399,
+"index_count": 252,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAGAA8ABkAGAA9ADwAPgA/AEAAPgBBAD8AJABCACUAJABDAEIARABFAEYARABHAEUAJgAQACgAJgASABAABABIAAYABABJAEgASgBLAEwASgBNAEsATgBPAFAATgBRAE8ALABSAFMALABUAFIAGwBVABoAGwBWAFUAVwBYAFkAVwBaAFgAJwBbACkAJwBcAFsAXQBeAF8AXQBgAF4AKgARACsAKgATABEACgBhAAkACgBiAGEAYwBkAGUAYwBmAGQALgBnAGgALgBpAGcAagBrAGwAagBtAGsACAAdAC8ACAALAB0ADAAeAA4ADABuAB4AHgBuAG8AMAAMADEAMABuAAwAbgANAHAAcQAwAHIAbgBzAA0ADQBzADMAbgAwAB8AbgAfAHMANAAwAHEANABxAA8AHwAwADQAcwAfAHQAcwB0ADIAdAAfACAAHwA0ADUANQA0AHUAHwA1AHYAdwB4AHkAdwB6AHgABQAcAC0ABQAHABwAFAAhABYAFAB7ACEAIQB7AHwAfQAUADYAfQB7ABQAewAVAH4AfwB9ADsAewCAABUAFQCAADgAewB9ACIAewAiAIAAOQB9AH8AOQB/ABcAIgB9ADkAgAAiAIEAgACBADcAgQAiACMAIgA5ADoAOgA5AIIAIgA6AIMA"),
+"lods": [0.02337523, PackedByteArray("AAABAAIAAAADAAEAGAAkABkAGQAaABgAJAAlABkAGQAbABoAJAAmACUAGwAnABoAJgAoACUAJgAQACgAJgASABAAJwApABoAJwAqACkAKgArACkAKgARACsAKgATABEABAAsAAYALAAcAAYALAAtABwABQAcAC0ABQAHABwACgAuAAkALgAdAAkALgAvAB0ACAAdAC8ACAALAB0ADAAeAA4ADAANAB4AMAANAAwAMAAMADEADQAyADMADQAfADIADQAwAB8AMgAfACAAHwAwADQANAAwAA8AHwA0ADUAFAAhABYAFAAVACEANgAVABQAFQA3ADgAFQAiADcAFQA2ACIANwAiACMAIgA2ADkAIgA5ADoAOQA2ADsAOQA7ABcA"), 0.81286746, PackedByteArray("AAABAAIAAAADAAEAGAAQABkAGAASABAAGQAaABgAGQAbABoAGwARABoAGwATABEABAAcAAYABQAcAAQABQAHABwACgAdAAkACAAdAAoACAALAB0ADAAeAA4ADAANAB4ADwANAAwADQAPAB8ADQAfACAAFAAhABYAFAAVACEAFwAVABQAFQAXACIAFQAiACMA"), 1.2005922, PackedByteArray("AAABAAIAAAADAAEABAAFAAYABQAHAAYACAAJAAoACAALAAkADAANAA4ADwANAAwAEAARABIAEAATABEAFAAVABYAFwAVABQA")],
+"material": SubResource("StandardMaterial3D_keood"),
+"name": "Table.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 132,
+"vertex_data": PackedByteArray("AAAAAAAA/z///wAA////P///AAAAAP8/AAAAAP///z8AALj2EwbjGAAAAAAAAAAA//+49hMG4xj//wAAAAAAAP//AAD//wCAAAC49uv54pj//7j26/nimAAAAAD//wCAAAAAAAAAAAAAALj26/kAAAAAAAD//wAAAAC49hMGAAD//7j2Ewb/3wAAuPbr+f+fAAC49hMG/9///7j26/n/n///AAD///+///+49hMG/7///wAAAAD/v///uPbr+f+/AAD///YZjcP/////9hmNwwAA//8I5nC8/////wjmcLz//wjmAAAAAAAACOb//wCAAAAI5v//AAAAAP//9hkAAAAA//8I5gAA//8I5gAA/7//////COb/v//////2Gf+/AABu/hURxtH//27+FRHG0QAA6/lGCf/f//9u/unuOK7//+v5Rgn/3wAAbv7p7jiu///r+bj2/58AAOv5uPb/nwAAiupkAI4DAAAI5gAAAAD//+nubv6qiv//COb//wCAAACK6mQAAAAAAAjmAAAAAAAAbv7p7gAAAADr+bj2AAAAAOv5RgkAAAAAbv4VEQAA//8I5v///7///27+FRH/v///6/lGCf+////r+bj2/7///27+6e7/v///6e5u/v+///+a/3QVjcMAAJr/dBWNwwAAmv90FanK//9u/hURqcr//5r/dBWpygAAbv4VEanK//+E/PsMxtEAAIT8+wzG0QAAhPz7DOLY///r+UYJ4tj//4T8+wzi2AAA6/lGCeLY//8D83oD4xgAAAPzegPjGAAAA/N6A8YR///p7pABxhH//wPzegPGEQAA6e6QAcYRAADp7pABqgr//4rqZACqCv//6e6QAaoKAACK6mQAqgr//wjmAACOA///iupkAI4DAAAI5gAAjgMAAJr/iupwvP//mv+K6nC8//+a/4rqVLUAAG7+6e5UtQAAmv+K6lS1//9u/unuVLUAAIT8A/M4rv//hPwD8ziu//+E/APzG6cAAOv5uPYbpwAAhPwD8xun///r+bj2G6cAAAPzhPzimP//A/OE/OKY//8D84T8xpEAAOnubv7GkQAAA/OE/MaR///p7m7+xpEAAIrqmv+qigAA6e5u/qqK//+K6pr/qor//4rqmv+OgwAACOb//46DAACK6pr/joP//wjm//+OgwAA6e5u/gAAAACK6pr/AAAAAAPzhPwAAAAAA/N6AwAAAADp7pABAAAAAIT8A/MAAAAAmv+K6gAAAACE/PsMAAAAAJr/dBUAAP/////2Gf+/AAD//wjm/78AAP//9hn/v/////8I5v+////p7pAB/7///4rqZAD/v///iuqa//+///8D83oD/7///wPzhPz/v///hPz7DP+///+a/3QV/7///4T8A/P/v///mv+K6v+/AAD/fwAA/38AAP9/AAD/f////3////9/////f////3//f///////f////3//f////z//f/8//3//P/9/////v////3////9/////f////3//fwAA/38AAP9/AAD/fwAA////f////3////9/////f////3//f////z//f/8//3//P/9//38AAP9/AAD/fwAA////f////3////9/////f////3////9/////f////3////9/////f////3//f////z//f////7////+/////v/8//3//P/9//38AAP9/AAD/fwAA/38AAP9/AAAAgAIA////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3//P/9/////v////7//P/9/////v/8//3//P/9/////v/8//3////9/////f////3////9//38AAACAAQD/fwAAAIACAP9/AAD/fwAA/38AAACAAQD/fwAA")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_6w7n2")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yaehf"]
+albedo_texture = ExtResource("16_2cqfq")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_074og"]
+albedo_texture = ExtResource("16_2cqfq")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cegan"]
+resource_name = "Backdrop"
+cull_mode = 2
+roughness = 0.5
+emission_enabled = true
+emission = Color(0.9876297, 0.6817929, 0.50486606, 1)
+emission_energy_multiplier = 3.5
+
+[node name="Main" type="Node3D"]
+script = ExtResource("1_1bvp3")
+
+[node name="StartXR" parent="." instance=ExtResource("1_0xm2m")]
+enable_passthrough = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_7mycd")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -5.9604645e-08, 1, 0, -1, -5.9604645e-08, -2.3841858e-07, 3.2813768, 0.21995282)
+visible = false
+
+[node name="CharacterXR" parent="." instance=ExtResource("3_kek77")]
+
+[node name="Ground" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.027252197, -0.25286865, 0.8918457)
+shape = SubResource("BoxShape3D_h2yge")
+
+[node name="Objects" type="Node3D" parent="."]
+script = ExtResource("4_yaehf")
+
+[node name="Ready" type="Node3D" parent="Objects"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.03)
+
+[node name="Label3D" type="Label3D" parent="Objects/Ready"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9325727, -0.4159437)
+pixel_size = 0.001
+text = "Prêt ?"
+
+[node name="ReadyButton" parent="Objects/Ready" instance=ExtResource("5_074og")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0.8318687, -0.41378725)
+
+[node name="InteractiveButton1" parent="Objects" instance=ExtResource("6_7mycd")]
+transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, -0.125, 1.1699442, -0.6105401)
+
+[node name="InteractiveButton2" parent="Objects" instance=ExtResource("5_5vw27")]
+transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, 0, 1.1699442, -0.6105401)
+
+[node name="InteractiveButton3" parent="Objects" instance=ExtResource("6_kek77")]
+transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, 0.125, 1.1699442, -0.6105401)
+
+[node name="InteractiveButton4" parent="Objects" instance=ExtResource("7_4c57u")]
+transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, -0.125, 1.0499442, -0.6105401)
+
+[node name="InteractiveButton5" parent="Objects" instance=ExtResource("8_efxa6")]
+transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, 0, 1.0499442, -0.6105401)
+
+[node name="InteractiveButton6" parent="Objects" instance=ExtResource("9_efxa6")]
+transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, 0.125, 1.0499442, -0.6105401)
+
+[node name="InteractiveButton7" parent="Objects" instance=ExtResource("10_dg77c")]
+transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, -0.125, 0.9299441, -0.6102169)
+
+[node name="InteractiveButton8" parent="Objects" instance=ExtResource("11_ycdy4")]
+transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, 0, 0.9299441, -0.6105401)
+
+[node name="InteractiveButton9" parent="Objects" instance=ExtResource("12_w48qg")]
+transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, 0.125, 0.9299441, -0.6105401)
+
+[node name="Cube" type="MeshInstance3D" parent="Objects"]
+transform = Transform3D(-9.616505e-10, 0, 0.3, 0, 0.207, 0, -0.022, 0, -1.3113417e-08, -0.005, 1.043, -0.623)
+mesh = SubResource("ArrayMesh_p8fw2")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_yaehf")
+
+[node name="XR" type="Node3D" parent="Objects"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.02278313)
+
+[node name="Cube2" type="MeshInstance3D" parent="Objects/XR"]
+transform = Transform3D(4.203508e-17, 0.207, -2.7319619e-08, 9.616505e-10, -9.048257e-09, -0.625, -0.021999998, 0, -2.7319617e-08, 0.0070546567, 0.6351639, -0.6655482)
+mesh = SubResource("ArrayMesh_p8fw2")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_074og")
+
+[node name="salle_neutre" parent="Objects" instance=ExtResource("4_7mycd")]
+transform = Transform3D(1.509958e-08, 0, -0.2, 0, 0.2, 0, 0.2, 0, 1.509958e-08, -0.009965628, 1.1936105, -0.55031925)
+visible = false
+
+[node name="Backdrop" parent="Objects/salle_neutre" index="0"]
+surface_material_override/0 = SubResource("StandardMaterial3D_cegan")
+
+[node name="salle_negative" parent="Objects" instance=ExtResource("5_lquwl")]
+transform = Transform3D(-0.8, 0, -1.2079664e-07, 0, 0.8, 0, 1.2079664e-07, 0, -0.8, 0.008526385, -0.0010295808, -0.03285262)
+visible = false
+
+[node name="chair_deskChair" parent="Objects/salle_negative" index="1"]
+transform = Transform3D(0.009999998, 0, 0, 0, 0, -0.009999998, 0, 0.009999998, 0, 3.1664968e-08, 0.58345115, -0.15378207)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Objects"]
+transform = Transform3D(1, 0, 0, 0, 0.17020947, 0.98540795, 0, -0.98540795, 0.17020947, 0, 1.9617368, 0.080945164)
+spot_range = 3.674
+spot_angle = 39.053535
+
+[node name="Indication" type="Label3D" parent="Objects"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4000001, -0.6)
+pixel_size = 0.001
+font_size = 60
+
+[node name="TimerDebut" type="Timer" parent="Objects"]
+process_callback = 0
+wait_time = 0.75
+one_shot = true
+
+[node name="PlacementAudio" type="Node3D" parent="Objects"]
+
+[node name="SolAvant" type="AudioStreamPlayer3D" parent="Objects/PlacementAudio"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.5)
+volume_db = 7.0
+
+[node name="SolArriere" type="AudioStreamPlayer3D" parent="Objects/PlacementAudio"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.2)
+volume_db = 7.0
+
+[node name="SolGauche" type="AudioStreamPlayer3D" parent="Objects/PlacementAudio"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 0)
+volume_db = 7.0
+
+[node name="SolDroite" type="AudioStreamPlayer3D" parent="Objects/PlacementAudio"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+volume_db = 7.0
+
+[node name="MilieuAvant" type="AudioStreamPlayer3D" parent="Objects/PlacementAudio"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6758451, -2.5)
+volume_db = 7.0
+
+[node name="MilieuArriere" type="AudioStreamPlayer3D" parent="Objects/PlacementAudio"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6758451, 2.2)
+volume_db = 7.0
+
+[node name="MilieuArriereProche" type="AudioStreamPlayer3D" parent="Objects/PlacementAudio"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6758451, 0.55545294)
+volume_db = 7.0
+
+[node name="SonEnv" type="AudioStreamPlayer3D" parent="Objects/PlacementAudio"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9367439, -0.091398954)
+volume_db = 7.0
+
+[node name="MilieuGauche" type="AudioStreamPlayer3D" parent="Objects/PlacementAudio"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 1.6758451, 0)
+volume_db = 7.0
+
+[node name="MilieuDroite" type="AudioStreamPlayer3D" parent="Objects/PlacementAudio"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 1.6758451, 0)
+volume_db = 7.0
+
+[editable path="Objects/salle_neutre"]
+[editable path="Objects/salle_negative"]
