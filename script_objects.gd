@@ -65,7 +65,7 @@ var sons_sociaux_list = [BREATHING, DOOR_KNOCKING, FOOTSTEPS]
 @onready var son_env: AudioStreamPlayer3D = $PlacementAudio/SonEnv
 
 # --- 3. VARIABLES D'ETAT DE L'EXPERIENCE ---
-var file_path: String = "user://resultats_experience.csv"
+var file_path: String = "user://resultats_methodo.csv"
 var liste_essais: Array[Dictionary] = []
 var current_trial_index: int = -1        
 var is_experiment_started: bool = false
@@ -308,7 +308,7 @@ func appliquer_ambiance(cond_id: int) -> void:
 			_jouer_son_sur_random_player(HEARTBEAT_120_BPM, true)
 			ambiance_sonore_active = true
 			# Sons toutes les 2 à 5 secondes
-			_boucle_sons_effrayants([DOOR_KNOCKING, FOOTSTEPS, BREATHING], 2.0, 5.0)
+			_boucle_sons_effrayants([DOOR_KNOCKING, FOOTSTEPS, BREATHING], 5.0, 7.0)
 			
 		Condition.NEG_BEBE_CLIGNO:
 			Liste_env[2].show()
@@ -322,8 +322,8 @@ func appliquer_ambiance(cond_id: int) -> void:
 			_jouer_son_sur_random_player(HEARTBEAT_120_BPM, true)
 			ambiance_sonore_active = true
 			
-			# Sons BEAUCOUP plus espacés (toutes les 4 à 8 secondes)
-			_boucle_sons_effrayants([BABY_CRYING, BABY_SLAP], 4.0, 8.0)
+			# Sons BEAUCOUP plus espacés (toutes les 10 à 12 secondes)
+			_boucle_sons_effrayants([BABY_CRYING, BABY_SLAP], 10.0, 12.0)
 
 # --- FONCTIONS D'AMBIANCE ---
 
@@ -413,4 +413,36 @@ func fin_experience() -> void:
 	Liste_env[0].show()
 	afficher_contenu_csv_console()
 
-func _process(_delta: float) -> void: pass
+# --- FONCTION D'AFFICHAGE FILTRÉE (MODIFIÉE) ---
+func afficher_dernieres_lignes_csv() -> void:
+	if not FileAccess.file_exists(file_path):
+		return
+
+	var file = FileAccess.open(file_path, FileAccess.READ)
+	var content = file.get_as_text()
+	file.close()
+	
+	# On découpe le texte en liste de lignes
+	var lines = content.split("\n", false) 
+	var total_lines = lines.size()
+	
+	print("\n\n===== CSV (16 PREMIERES DES 31 DERNIERES) =====")
+	
+	# 1. On détermine le début du bloc des 31 dernières lignes
+	# Si on a moins de 31 lignes, on commence à 0.
+	var start_index = max(0, total_lines - 35)
+	
+	# 2. On détermine la fin de l'affichage (16 lignes après le début du bloc)
+	# On s'assure de ne pas dépasser la fin du fichier (min)
+	var end_index = min(total_lines, start_index + 20)
+	
+	# 3. Boucle d'affichage
+	for i in range(start_index, end_index):
+		print(lines[i])
+			
+	print("===============================================\n")
+
+# --- PROCESS SECURISE ---
+func _process(delta: float) -> void:
+	#afficher_dernieres_lignes_csv()
+	pass

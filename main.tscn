@@ -111,7 +111,7 @@ shape = SubResource("BoxShape3D_h2yge")
 script = ExtResource("4_yaehf")
 
 [node name="Ready" type="Node3D" parent="Objects"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.03)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.034410685)
 
 [node name="Label3D" type="Label3D" parent="Objects/Ready"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9325727, -0.4159437)
@@ -122,57 +122,57 @@ text = "Prêt ?"
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0.8318687, -0.41378725)
 
 [node name="InteractiveButton1" parent="Objects" instance=ExtResource("6_7mycd")]
-transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, -0.125, 1.1699442, -0.6105401)
+transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, -0.125, 1.1699442, -0.6749508)
 
 [node name="InteractiveButton2" parent="Objects" instance=ExtResource("5_5vw27")]
-transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, 0, 1.1699442, -0.6105401)
+transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, 0, 1.1699442, -0.6749508)
 
 [node name="InteractiveButton3" parent="Objects" instance=ExtResource("6_kek77")]
-transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, 0.125, 1.1699442, -0.6105401)
+transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, 0.125, 1.1699442, -0.6749508)
 
 [node name="InteractiveButton4" parent="Objects" instance=ExtResource("7_4c57u")]
-transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, -0.125, 1.0499442, -0.6105401)
+transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, -0.125, 1.0499442, -0.6749508)
 
 [node name="InteractiveButton5" parent="Objects" instance=ExtResource("8_efxa6")]
-transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, 0, 1.0499442, -0.6105401)
+transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, 0, 1.0499442, -0.6749508)
 
 [node name="InteractiveButton6" parent="Objects" instance=ExtResource("9_efxa6")]
-transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, 0.125, 1.0499442, -0.6105401)
+transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, 0.125, 1.0499442, -0.6749508)
 
 [node name="InteractiveButton7" parent="Objects" instance=ExtResource("10_dg77c")]
-transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, -0.125, 0.9299441, -0.6102169)
+transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, -0.125, 0.9299441, -0.6746276)
 
 [node name="InteractiveButton8" parent="Objects" instance=ExtResource("11_ycdy4")]
-transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, 0, 0.9299441, -0.6105401)
+transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, 0, 0.9299441, -0.6749508)
 
 [node name="InteractiveButton9" parent="Objects" instance=ExtResource("12_w48qg")]
-transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, 0.125, 0.9299441, -0.6105401)
+transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, 0.125, 0.9299441, -0.6749508)
 
 [node name="Cube" type="MeshInstance3D" parent="Objects"]
-transform = Transform3D(-9.616505e-10, 0, 0.3, 0, 0.207, 0, -0.022, 0, -1.3113417e-08, -0.005, 1.043, -0.623)
+transform = Transform3D(-9.616505e-10, 0, 0.3, 0, 0.207, 0, -0.022, 0, -1.3113417e-08, -0.005, 1.043, -0.6874107)
 mesh = SubResource("ArrayMesh_p8fw2")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_yaehf")
 
 [node name="XR" type="Node3D" parent="Objects"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.02278313)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.041627556)
 
 [node name="Cube2" type="MeshInstance3D" parent="Objects/XR"]
 transform = Transform3D(4.203508e-17, 0.207, -2.7319619e-08, 9.616505e-10, -9.048257e-09, -0.625, -0.021999998, 0, -2.7319617e-08, 0.0070546567, 0.6351639, -0.6655482)
+visible = false
 mesh = SubResource("ArrayMesh_p8fw2")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_074og")
 
 [node name="salle_neutre" parent="Objects" instance=ExtResource("4_7mycd")]
-transform = Transform3D(1.509958e-08, 0, -0.2, 0, 0.2, 0, 0.2, 0, 1.509958e-08, -0.009965628, 1.1936105, -0.55031925)
+transform = Transform3D(1.509958e-08, 0, -0.2, 0, 0.2, 0, 0.2, 0, 1.509958e-08, -0.009965628, 1.1936105, -0.61472994)
 visible = false
 
 [node name="Backdrop" parent="Objects/salle_neutre" index="0"]
 surface_material_override/0 = SubResource("StandardMaterial3D_cegan")
 
 [node name="salle_negative" parent="Objects" instance=ExtResource("5_lquwl")]
-transform = Transform3D(-0.8, 0, -1.2079664e-07, 0, 0.8, 0, 1.2079664e-07, 0, -0.8, 0.008526385, -0.0010295808, -0.03285262)
-visible = false
+transform = Transform3D(-0.8, 0, -1.2079664e-07, 0, 0.8, 0, 1.2079664e-07, 0, -0.8, 0.008526385, -0.0010295808, -0.09726331)
 
 [node name="chair_deskChair" parent="Objects/salle_negative" index="1"]
 transform = Transform3D(0.009999998, 0, 0, 0, 0, -0.009999998, 0, 0.009999998, 0, 3.1664968e-08, 0.58345115, -0.15378207)
